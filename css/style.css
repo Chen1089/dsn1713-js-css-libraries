@@ -41,3 +41,13 @@ footer {
 
 
 /*** Add any styles your library needs below this line ***/
+
+/* Library 1. Hover.css - Reduce Motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    .hvr-grow { transition:none;}
+  }
+  .hvr-grow:hover, .hvr-grow:focus, .hvr-grow:active {
+    transform:none;
+  }
+}
